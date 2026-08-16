@@ -11,3 +11,574 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* Адаптивная верстка */
+@media (max-width: 1200px) {
+  .homePage {
+    flex-direction: column;
+  }
+  
+  .wrapperAside {
+    flex: none;
+    width: 100%;
+  }
+  
+  .wrapperMain {
+    flex: none;
+    width: 100%;
+  }
+  
+  .bockPan {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+  
+  .navBock {
+    height: auto;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 992px) {
+  .mainPlayPage,
+  .MyMusicPage,
+  .mainMyMusic,
+  .topSectionMyMusic {
+    width: 100%;
+    max-width: 768px;
+  }
+  
+  .premiumContainer {
+    width: 100%;
+    padding: 0 20px;
+  }
+  
+  .premiumCardContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .preimCard {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .ZagViz {
+    width: 100%;
+    max-width: 768px;
+    height: auto;
+    padding: 40px 20px;
+  }
+  
+  .ZagViz.prem h2 {
+    margin-bottom: 0;
+  }
+  
+  .premText {
+    width: 100%;
+    padding: 0 20px;
+  }
+  
+  .AboutCard {
+    width: 100%;
+    max-width: 768px;
+    flex-direction: column;
+    height: auto;
+  }
+  
+  .Text {
+    width: 100%;
+    padding: 30px 20px;
+  }
+  
+  .AboutCard img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+  }
+  
+  .profileContent {
+    width: 100%;
+    flex-direction: column;
+  }
+  
+  .imgProfile,
+  .contentProfile,
+  .editButton {
+    width: 100%;
+  }
+  
+  .iconImgProfile {
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    height: auto;
+    min-height: 80px;
+  }
+  
+  .nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: 100%;
+    padding: 10px;
+  }
+  
+  .vhod {
+    width: 60px;
+    height: 35px;
+    font-size: 16px;
+  }
+  
+  .search-container {
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  .profileBar {
+    width: 200px;
+  }
+  
+  .nameAndLogo span {
+    display: none;
+  }
+  
+  .footer {
+    height: auto;
+    padding: 30px 20px;
+  }
+  
+  .topSection {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .navFoot {
+    max-width: 100%;
+  }
+  
+  .navFoot ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .socSeti {
+    width: 200px;
+  }
+  
+  .logoFot {
+    width: 100%;
+    text-align: center;
+    align-items: center;
+  }
+  
+  .navTopWrapper {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  h1 {
+    font-size: 28px;
+  }
+  
+  .main h2,
+  .MyMusicPage h2 {
+    font-size: 20px;
+  }
+  
+  .chartsAlbumCards {
+    max-width: 100%;
+    padding: 0 15px;
+  }
+  
+  .albumCard {
+    min-width: 140px;
+  }
+  
+  .albumCard img {
+    width: 140px;
+    height: 140px;
+  }
+  
+  .playlist-card {
+    min-width: 150px;
+  }
+  
+  .playlist-image,
+  .playlist-image img,
+  .playlistCard img {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .ganreContainer {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .ganreCard {
+    min-width: 150px;
+  }
+  
+  .formContainer {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+  
+  .formContainer.login {
+    flex-direction: column;
+  }
+  
+  .formWrapper,
+  .wrapperImgReg {
+    width: 100%;
+    height: auto;
+  }
+  
+  .wrapperImgReg {
+    min-height: 200px;
+    order: -1;
+  }
+  
+  .contactForm {
+    width: 100%;
+  }
+  
+  .textArContact {
+    width: 100%;
+  }
+  
+  .geoOfficeCard {
+    flex-direction: column;
+    height: auto;
+    gap: 30px;
+  }
+  
+  .imageOffice {
+    justify-content: center;
+  }
+  
+  .imgOffice {
+    width: 100%;
+    max-width: 350px;
+    height: 250px;
+  }
+  
+  .wrapperAdressTimeData {
+    width: 100%;
+    padding-left: 0;
+  }
+  
+  .snipetsWrapper {
+    height: auto;
+    padding: 20px;
+  }
+  
+  .snipetCard {
+    flex-direction: column;
+  }
+  
+  .oblozhSnipet,
+  .contentSnip {
+    width: 100%;
+  }
+  
+  .imgSnipet {
+    width: 150px;
+    height: 150px;
+  }
+  
+  .slider-container {
+    height: 300px;
+  }
+  
+  .slide {
+    height: 300px;
+  }
+  
+  .slide-content {
+    padding-top: 60px;
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .nav ul {
+    font-size: 10px;
+    gap: 5px;
+  }
+  
+  .vhod {
+    width: 50px;
+    height: 30px;
+    font-size: 14px;
+  }
+  
+  h1 {
+    font-size: 24px;
+  }
+  
+  .main h2,
+  .MyMusicPage h2 {
+    font-size: 18px;
+  }
+  
+  .tracksContainer {
+    padding: 0 10px;
+  }
+  
+  .tracksCard {
+    font-size: 10px;
+    height: auto;
+    padding: 10px;
+  }
+  
+  .trackLogo,
+  .trackLogo img {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .trackNameAvt,
+  .nameAlbum,
+  .prodTrack {
+    flex: 1;
+    font-size: 10px;
+  }
+  
+  .albumCard {
+    min-width: 120px;
+  }
+  
+  .albumCard img {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .albumCard p {
+    font-size: 14px;
+  }
+  
+  .albumCard span {
+    font-size: 10px;
+  }
+  
+  .playlist-card {
+    min-width: 130px;
+  }
+  
+  .playlist-image,
+  .playlist-image img {
+    width: 130px;
+    height: 130px;
+  }
+  
+  .ganreCard {
+    min-width: 130px;
+    height: 150px;
+    font-size: 18px;
+  }
+  
+  .ganreCard img {
+    width: 30px;
+    height: 20px;
+  }
+  
+  .btnCreatePlay,
+  .btnCreatePlay img {
+    width: 120px;
+    height: 160px;
+  }
+  
+  .btnCreatePlay img {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .artistCard {
+    width: 120px;
+    height: auto;
+    font-size: 14px;
+  }
+  
+  .artistImg {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .preimCard {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    min-height: 350px;
+  }
+  
+  .topTextSection {
+    width: 150px;
+    font-size: 11px;
+  }
+  
+  .logoContainerPrem {
+    margin: 15px 40px 10px 20px;
+    font-size: 14px;
+  }
+  
+  .logoContainerPrem img {
+    width: 40px;
+    height: 25px;
+  }
+  
+  .namePlan {
+    margin: 0 40px 15px 20px;
+    font-size: 18px;
+  }
+  
+  .textPrice {
+    margin: 0 30px 10px 20px;
+    font-size: 13px;
+  }
+  
+  .spisOp {
+    width: 100%;
+    font-size: 10px;
+    margin: 15px auto;
+  }
+  
+  .btnPreim {
+    width: 200px;
+    font-size: 8px;
+  }
+  
+  .ZagViz h1,
+  .ZagViz h2 {
+    font-size: 28px;
+  }
+  
+  .ZagImg {
+    width: 200px;
+    height: auto;
+    position: relative;
+    top: auto;
+    margin-top: 20px;
+  }
+  
+  .premText {
+    font-size: 24px;
+  }
+  
+  .AboutCard h2 {
+    font-size: 24px;
+  }
+  
+  .AboutCard p {
+    font-size: 16px;
+  }
+  
+  .Text {
+    padding: 20px 15px;
+  }
+  
+  .Text h2 {
+    padding-left: 30px;
+  }
+  
+  .Text p {
+    padding-left: 20px;
+  }
+  
+  .formMain {
+    font-size: 11px;
+  }
+  
+  .inpRegForm,
+  .wrapperInpLog {
+    width: 100%;
+    max-width: 280px;
+  }
+  
+  .btnFormSubmit {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .btnFormSubmit img {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .elInp {
+    flex-basis: 100%;
+  }
+  
+  .textArContact {
+    height: 100px;
+  }
+  
+  .btnContact {
+    width: 100%;
+    max-width: 200px;
+  }
+  
+  .textContentGeo {
+    gap: 20px;
+  }
+  
+  .wrapperAdressTimeData {
+    font-size: 16px;
+    padding-left: 30px;
+  }
+  
+  .imgSnipet {
+    width: 120px;
+    height: 120px;
+  }
+  
+  .contentSnip > h2 {
+    font-size: 18px;
+  }
+  
+  .infoSnip {
+    font-size: 12px;
+    gap: 10px;
+  }
+  
+  .slider-container {
+    height: 250px;
+  }
+  
+  .slide {
+    height: 250px;
+  }
+  
+  .slide-content h3 {
+    font-size: 1.2em;
+  }
+  
+  .fourYouCard {
+    padding: 10px;
+  }
+  
+  .bodyFourYouCard {
+    overflow-x: auto;
+    justify-content: flex-start;
+  }
+  
+  .playlistCard {
+    min-width: 150px;
+  }
+  
+  .profileBtn {
+    width: 100%;
+  }
+  
+  .nameAndLogo span {
+    display: inline;
+  }
+}
