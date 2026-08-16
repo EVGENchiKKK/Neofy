@@ -1,0 +1,54 @@
+{
+    "tracks": [
+      {
+        "id": 1,
+        "title": "Not Obama",
+        "artist": "Big Baby Tape, Aarne",
+        "album": "PEECABOO",
+        "plays": 2456789,
+        "duration": "2:24",
+        "cover": "/images/covers/Notobama.jpg",
+        "reliz": "2024"
+      },
+      {
+        "id": 2,
+        "title": "Добро Пожаловать На Луну",
+        "artist": "PHARAON",
+        "album": "10:13",
+        "plays": 1876543,
+        "duration": "2:25",
+        "cover": "/images/covers/1QjX8lbNSCU.jpg",
+        "reliz": "2025"
+      },
+      {
+        "id": 3,
+        "title": "Most Valuable Pirate",
+        "artist": "FRIENDLY THUG 52 NGG",
+        "album": "Graf Monte-Cristo / Most Valuable Pirate",
+        "plays": 3210987,
+        "duration": "1:49",
+        "cover": "/images/covers/A_0rXOSM9SU.jpg",
+        "reliz": "2025"
+      },
+      {
+        "id": 4,
+        "title": "Pimpin'",
+        "artist": "Yanix",
+        "album": "Vibes",
+        "plays": 3110987,
+        "duration": "2:33",
+        "cover": "/images/covers/bzBci7ex3pU.jpg",
+        "reliz": "2025"
+      },
+      {
+        "id": 5,
+        "title": "Бандит",
+        "artist": "OG Buda",
+        "album": "ОПГ СИТИ",
+        "plays": 4110987,
+        "duration": "3:13",
+        "cover": "/images/covers/OPGCITY.jpg",
+        "reliz": "2019"
+      }
+  ]
+}

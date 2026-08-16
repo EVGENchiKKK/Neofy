@@ -1,0 +1,105 @@
+.footer {
+    width: 100%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+    justify-content: space-around;
+    background-color: #3F5040;
+    color: #fff;
+}
+
+.footer.noVizit {
+    background: none;
+    font-size: 10px;
+    margin-bottom: 60px;
+}
+
+.footer.noVizit .socSeti {
+    width: 130px;
+}
+
+.footer.noVizit .navFoot ul {
+    font-size: 10px;
+}
+
+.footer.noVizit .topSection {
+    justify-content: space-between;
+}
+
+.footer.noVizit .navTopIcon {
+    width: 60px;
+    height: 60px;
+}
+
+.topSection {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.footer.noVizit .topSection.bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 15px;
+}
+
+.navFoot {
+    display: flex;
+    max-width: 670px;
+    height: 35px;
+    color: #fff;
+}
+
+.navFoot ul {
+    display: flex;
+    column-gap: 20px;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    padding: 0%;
+}
+
+.socSeti {
+    display: flex;
+    justify-content: space-around;
+    width: 256px;
+    height: 62px;
+    align-items: center;
+}
+
+.socSeti hr {
+    height: 25px;
+    width: 3px;
+    background-color: #fff;
+    border-radius: 20px;
+}
+
+.socLogo {
+    max-width: 30px;
+    max-height: 30px;
+}
+
+.logoFot {
+    width: 590px;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 20px;
+}
+
+.navTopWrapper {
+    width: 256px;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+}
+
+.navTopIcon {
+    width: 70px;
+    height: 70px;
+}

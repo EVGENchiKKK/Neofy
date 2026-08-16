@@ -1,0 +1,248 @@
+.formPage {
+    height: 100vh;
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.formContainer {
+    background: #282828;
+    width: 760px;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 15px;
+}
+
+.formContainer.login {
+    flex-direction: row-reverse;
+}
+
+.formWrapper {
+    width: 340px;
+    height: 410px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.formWrapper > .wrapperBackToHome {
+    margin-right: auto;
+    margin-left: 20px;
+    width: 160px;
+    height: 30px;
+    font-size: 10px;
+}
+
+.wrapperBackToHome.login {
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+.wrapperBackToHome > .backToHome {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.wrapperBackToHome > .backToHome > img {
+    width: 25px;
+}
+
+.formMain {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 330px;
+    font-size: 13px;
+    color: #fff;
+    gap: 10px;
+}
+
+.headerForm {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-bottom: auto;
+}
+
+.formMain > form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: auto;
+}
+
+.formMain > .headerForm > h1 {
+    font-size: 24px;
+    margin-top: 0;
+}
+
+.footerForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+.btnFormSubmit {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+    background: #15FF00;
+    border: none;
+}
+
+.btnFormSubmit.login {
+    border-radius: 20px;
+    width: 80px;
+    height: 25px;
+}
+
+.btnFormSubmit > img {
+    width: 25px;
+    height: 25px;
+}
+
+.pageStage {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 50px;
+}
+
+.wrapperImgReg {
+    width: 340px;
+    height: 410px;
+    background-image: url('./../image/img/zagimg.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logoContainerPrem.form {
+    margin: 0;
+    width: 180px;
+    height: 45px;
+    font-size: 26px;
+}
+
+.logoContainerPrem.form img {
+    width: 70px;
+    height: 45px;
+}
+
+.stageIndicator {
+    width: 10px;
+    height: 10px;
+    border-radius: 100%;
+    background-color: #fff;
+}
+
+.stageRegOne {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    gap: 20px;
+    height: auto;
+}
+
+.stageRegOne > .formInpReg, .labelInp {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.labelInp {
+    gap: 10px;
+    min-height: 50px;
+    position: relative;
+}
+
+.labelInp > .nameInp {
+    margin-right: auto;
+    font-size: 13px;
+    font-weight: 100;
+    height: 10px;
+}
+
+.labelInp > .inpRegForm {
+    width: 280px;
+    min-height: 25px;
+    border-radius: 20px;
+    border: none;
+    padding-left: 20px;
+}
+
+.inpRegForm.select {
+    width: 300px;
+}
+
+.errorMes {
+    font-size: 10px;
+    margin-right: auto;
+    position: absolute;
+    bottom: -15px;
+    right: 0;
+    margin: 0;
+    text-align: right;
+}
+
+.wrapperInpLog {
+    width: 300px;
+    height: 70px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.wrapperInpLog > label {
+    font-size: 13px;
+}
+
+.inpRegForm {
+    height: 30px;
+    width: 280px;
+    border-radius: 20px;
+    border: none;
+    padding-left: 20px;
+}
+
+.remembermeWrapper {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.textRouteReg {
+    font-size: 10px;
+}
+
+.footerForm.login {
+    gap: 20px;
+}

@@ -1,0 +1,24 @@
+{
+    "artists": [
+        {
+            "id": 1,
+            "nikName": "Big Baby Tape",
+            "icon": "/images/artists/BigBabyTape.jpg" 
+        },
+        {
+            "id": 2,
+            "nikName": "ROCKET",
+            "icon": "/images/artists/ROCKET.jpg"
+        },
+        {
+            "id": 3,
+            "nikName": "Bumble Beezy",
+            "icon": "/images/artists/BumbleBeezy.jpg"
+        },
+        {
+            "id": 4,
+            "nikName": "LILDRUGHILL",
+            "icon": "/images/artists/LILDRUGHILL.jpg"
+        }
+    ]    
+}

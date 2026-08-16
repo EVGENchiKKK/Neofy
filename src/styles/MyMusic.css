@@ -1,0 +1,193 @@
+.MyMusicPage {
+    margin: 50px auto;
+    width: 850px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.mainMyMusic.noMyMusic {
+    background-color: rgba(40, 40, 40, 0.5);
+}
+
+.MyMusicPage h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.mainMyMusic {
+    display: flex;
+    flex-direction: column;
+    background-color: #282828;
+    align-items: flex-start;
+    width: 850px;
+    border-radius: 20px;
+}
+
+.topSectionMyMusic {
+    width: 850px;
+    height: 291px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    color: #fff;
+    background-image: url('./../image/img/omi-omi.jpg');
+    background-repeat: no-repeat;
+    background-size: cover, 100%;
+    background-position: center;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.topSectionMyMusic.opening {
+    background-image: url('./../image/img/zagimg.png');
+}
+
+.topSectionMyMusic.opening > .contentTop, .topSectionMyMusic.opening > .contentTop > h1 {
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    color: #000;
+    gap: 10px;
+}
+
+.topSectionMyMusic.profile {
+    height: 450px;
+    background: #282828;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    padding: 30px 0;
+}
+
+.contentTop {
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-end;
+    margin: 20px 40px;
+}
+
+.contentTop hr {
+    width: 200px;
+    margin-left: 2px;
+    margin: 5px 0;
+}
+
+.contentTop h1 {
+    font-size: 32px;
+}
+
+.contentTop h2 {
+    color: #fff;
+    font-size: 20px;
+}
+
+.bottomSectionMyMusic {
+    width: 760px;
+    margin: 0 auto;
+}
+
+.sectionMymusic {
+    width: 100%;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    font-size: 24px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.sectionMymusic.first {
+    margin-top: 5px;
+}
+
+.wrapperCreate {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.btnCreatePlay {
+    width: 160px;
+    height: 212px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-around;
+    transition: all 0.3s ease;
+    animation: fadeIn 0.5s ease forwards;
+}
+
+.imgCreate {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 160px;
+    height: 160px;
+    background-color: #121412;
+    border-radius: 10px;
+}
+
+.btnCreatePlay img {
+    width: 30px;
+    height: 30px;
+}
+
+.btnCreatePlay p {
+    text-align: left;
+    font-size: 16px;
+    color: #fff;
+}
+
+.favoriteArtist {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.artistCard {
+    width: 160px;
+    height: 201px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 16px;
+}
+
+.artistImg {
+    width: 100%;
+    height: 160px;
+    border-radius: 100%;
+}
+
+.btnPlay {
+    width: 50px;
+    height: 50px;
+    background-color: #fff;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imgPlay {
+    width: 15px;
+    height: 20px;
+    margin-left: 2px;
+    background-image: url('./../image/icons/Play.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}

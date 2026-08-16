@@ -1,0 +1,27 @@
+.ganreCard {
+    position: relative;
+    width: 175px;
+    height: 200px;
+    border-radius: 10px;
+    font-size: 24px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.ganreCard img {
+    width: 40px;
+    height: 25px;
+    position: absolute;
+    top: 10%;
+    left: 10%;
+}
+
+.ganreContainer {
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+}
