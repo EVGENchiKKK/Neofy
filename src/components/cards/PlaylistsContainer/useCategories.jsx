@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { getCategories } from "../../../api/api";
 
 export const useCategories = () => {
     const [genres, setGenres] = useState([]);
@@ -8,10 +7,23 @@ export const useCategories = () => {
 
 
     useEffect(() => {
-        getCategories().then(({ data }) => {
-            data?.categories?.items && setGenres(data?.categories?.items)
-        }).catch((error) =>
-            setError('Не удалось загрузить жанры. Проверьте настройки Spotify')).finally(() => setLoading(false))
+        fetch('/GanrePod.json')
+            .then((response) => {
+                if (!response.ok) {
+                    throw new Error('Failed to load genres');
+                }
+                return response.json();
+            })
+            .then((data) => {
+                const localGenres = data?.ganre || [];
+                setGenres(localGenres.map((genre) => ({
+                    id: genre.id,
+                    name: genre.title,
+                    icons: [{ url: genre.bgImage }],
+                })));
+            })
+            .catch(() => setError('Не удалось загрузить жанры.'))
+            .finally(() => setLoading(false))
     }, [])
 
 

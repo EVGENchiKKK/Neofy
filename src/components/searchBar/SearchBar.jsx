@@ -40,7 +40,7 @@ export const SearchBar = () => {
                                     <img src={profileLogo} alt="" />
                                 </div>
 
-                                <button className='strelLogo'><img src={strelVniz} alt="" /></button>
+                                <span className='strelLogo'><img src={strelVniz} alt="" /></span>
                             </div>
 
                         </button>

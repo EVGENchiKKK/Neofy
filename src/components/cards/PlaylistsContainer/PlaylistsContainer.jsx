@@ -27,8 +27,8 @@ export const PlaylistCollection = ({ collectionName }) => {
   return (
     <div className="playlists-container">
       <div className="playlists-container">
-        {playlists.map(playlist => (
-          <div className="playlist-card">
+        {playlists.map((playlist, index) => (
+          <div className="playlist-card" key={playlist.id || `${collectionName}-${playlist.title}-${index}`}>
             <div className="playlist-image">
               <img
                 src={playlist.imageUrl}

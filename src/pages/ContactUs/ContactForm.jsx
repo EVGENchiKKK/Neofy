@@ -7,7 +7,7 @@ export const ContactForm = () => {
                 <input type="tel" placeholder="Телефон" className="elInp" />
                 <input type="text" placeholder="Тема вопроса" className="elInp" />
             </div>
-            <textarea name="" id="" rows="5" cols="50" maxlength="500" placeholder="Сообщение..." className="textArContact"></textarea>
+            <textarea name="" id="" rows="5" cols="50" maxLength="500" placeholder="Сообщение..." className="textArContact"></textarea>
             <button type="submit" placeholder="Оставить заявку" className="btnContact">Отправить</button>
         </form>
     )

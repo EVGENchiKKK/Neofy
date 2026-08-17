@@ -29,15 +29,15 @@ export const PremiumContainer = ({ collectionPlan, showTitle = true, profile = t
                     <span>{preim.price} руб / в месяц</span>
                 </div>
                 <hr />
-                {preim.preim.map((item, index) => (
-                    <ul className={`spisOp ${profile && "profile"}`}>
-                        <li key={index}>
+                <ul className={`spisOp ${profile && "profile"}`}>
+                    {preim.preim.map((item, index) => (
+                        <li key={`${preim.id}-${index}`}>
                             <div>{item.colvoAkk}</div>
                             <div>{item.sale}</div>
                             <div>{item.vozmoxhOtm}</div>
                         </li>
-                    </ul>
-                ))}
+                    ))}
+                </ul>
                 <hr />
                 <button className={`btnPreim ${profile && "profile"}`} style={preimCardStyle}>
                     Попробуйте бесплатно в течение 1 месяца

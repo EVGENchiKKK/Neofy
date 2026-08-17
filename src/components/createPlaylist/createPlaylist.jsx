@@ -12,9 +12,7 @@ export const CreatePlaylist = ({ userId, onPlaylistCreated, onClose }) => {
 
     // Функция для получения токена из localStorage
     const getAuthToken = () => {
-        return localStorage.getItem('authToken') ||
-            localStorage.getItem('token') ||
-            sessionStorage.getItem('authToken');
+        return localStorage.getItem('authToken') || sessionStorage.getItem('authToken');
     };
 
     // Создаем экземпляр axios с настройками авторизации
@@ -27,7 +25,7 @@ export const CreatePlaylist = ({ userId, onPlaylistCreated, onClose }) => {
         (config) => {
             const token = getAuthToken();
             if (token) {
-                config.headers.Authorization = `Bearer ${token}`;
+                config.headers.Authorization = token.startsWith('Bearer ') ? token : `Bearer ${token}`;
             }
             return config;
         },

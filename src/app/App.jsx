@@ -9,16 +9,9 @@ import { MyMusic } from '../pages/MyMusic/MyMusicPage';
 import { OpeningPage } from '../pages/Opening/Opening';
 import { Profile } from '../pages/Profile/Profile';
 import { ContactUs } from '../pages/ContactUs/ContactUs';
-import { useEffect } from 'react';
-import { getToken } from '../api/get-token';
 import { LoginPage } from '../pages/LoginPage/LoginPage';
 
 function App() {
-
-  useEffect(() => {
-    getToken()
-  }, [])
-
   return (
     <div className='App'>
       <div className='black'>

@@ -13,7 +13,6 @@ import Logo from './../../image/img/Иконка муз.дорожки.png'
 import './../../styles/login-form.css';
 
 export const RegisterForm = () => {
-    const [isAuthenticated, setIsAuthenticated] = useState(false);
     const [pages, setPages] = useState(0);
     const navigate = useNavigate();
     const { register: registerUser, loading, error } = useRegister();
@@ -71,13 +70,13 @@ export const RegisterForm = () => {
             birthday: data.dateDr
         };
 
-        await registerUser(payload);
+        const result = await registerUser(payload);
 
-        if (!error) {
+        if (result.success) {
             alert("Регистрация завершена");
             navigate('/login');
         } else {
-            alert(error);
+            alert(result.error);
         }
     };
 
@@ -87,19 +86,6 @@ export const RegisterForm = () => {
             setPages((currPage) => currPage + 1);
         };
     };
-
-    const handleLogin = (loginData) => {
-        console.log("Вход выполнен:", loginData);
-        setIsAuthenticated(true);
-    };
-
-    const handleLogout = () => {
-        setIsAuthenticated(false);
-    };
-
-    if (isAuthenticated) {
-        return <LoginPage onLogin={handleLogin} onLogout={handleLogout} />
-    }
 
     return (
         <main className="formPage">
@@ -122,9 +108,11 @@ export const RegisterForm = () => {
                                     type={pages === titleStage.length - 1 ? "submit" : "button"}
                                     onClick={pages === titleStage.length - 1 ? undefined : handleNext}
                                     className="btnFormSubmit"
+                                    disabled={loading}
                                 >
                                     <img src={strelPravoForm} alt="" />
                                 </button>
+                                {error && <p className="errorMes">{error}</p>}
                                 <div className="pageStage">
                                     {titleStage.map((title, index) => (
                                         <div key={index}

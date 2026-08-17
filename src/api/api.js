@@ -1,13 +1,5 @@
 import axios from "axios"
-import { getToken } from "./get-token"
-import { BASE_URL, BASE_URL_SPOT } from "../const/baseConst"
-
-export const Spotify = () => {
-    return {
-        ClientId:  "095d82f3539345b0b4831e4403ee13e8",
-        ClientSecret: "a9025000417a4a258c47618123494497"
-    }
-}
+import { BASE_URL } from "../const/baseConst"
 
 export const client = axios.create({
     baseURL:BASE_URL,
@@ -45,19 +37,3 @@ export const updateUserProfile = async (userId, updateData) => {
     const response = await client.put(`users/${userId}`, updateData);
     return response;
 };
-
-export const getCategories = async ()=>{
-    const data = await client.get(`${BASE_URL_SPOT}browse/categories`,{
-    headers:{
-        'Authorization':localStorage.getItem('token')
-    }, 
-    params: {
-        locale: 'ru_RU',
-        limit: 4,
-    },})
-
-    if(data.status !==200){
-        getToken()
-    }
-    return data
-}

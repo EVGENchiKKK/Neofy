@@ -9,11 +9,14 @@ export const useRegister = () => {
     const register = async (userData) => {
         try {
             setLoading(true);
+            setError(null);
             const response = await onSubmitRegister(userData);
             setData(response.data);
+            return { success: true, data: response.data };
         } catch (err) {
             const message = err.response?.data?.error || 'Ошибка при регистрации';
             setError(message);
+            return { success: false, error: message };
         } finally {
             setLoading(false);
         }
